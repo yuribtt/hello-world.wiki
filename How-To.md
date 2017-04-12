@@ -6,10 +6,18 @@ O modelo de grafo é representado por 3 classes no Graphast:
 
 NodeImpl
 
+![](https://github.com/yuribtt/hello-world/blob/master/NodeImpl.jpg)
+
 EdgeImpl
+
+![](https://github.com/yuribtt/hello-world/blob/master/EdgeImpl.jpg)
+
 > Observe que *EdgeImpl* não referência os objetos nós que a formam, mas sim os **id** dos *NodeImpl*
 
 GraphImpl
+
+![](https://github.com/yuribtt/hello-world/blob/master/GraphImpl.jpg)
+
 > Observe que *GraphImpl* não referência os objetos nós e arestas que o formam, mas sim os **id** dos *NodeImpl* e das *EdgeImpl*
 
 
